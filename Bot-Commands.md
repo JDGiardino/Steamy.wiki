@@ -1,4 +1,3 @@
-## Bot Commands
 The following lists all the commands Steamy bot can preform and examples of their output:
 
 `$help` - This command sends a direct message to user who called it, with a list of all commands Steamy can preform.
