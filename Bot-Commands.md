@@ -1,6 +1,6 @@
 The following lists all the commands Steamy bot can preform and examples of their output:
 
-### `$help` - This command sends a direct message to user who called it, with a list of all commands Steamy can preform.
+`$help` - This command sends a direct message to user who called it, with a list of all commands Steamy can preform.
 
 <img width="602" alt="Screen Shot 2021-12-21 at 10 22 59 PM" src="https://user-images.githubusercontent.com/14614633/147030248-b1fefcd2-7f55-477a-8b73-4ce7b129e62a.png">
 <img width="747" alt="Screen Shot 2021-12-21 at 10 23 24 PM" src="https://user-images.githubusercontent.com/14614633/147030266-0cd25832-091f-46c5-a574-b9f38cac90df.png">
