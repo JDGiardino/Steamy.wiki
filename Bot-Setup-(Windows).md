@@ -29,7 +29,7 @@ Now you'll need to install Poetry which is a dependency management and packaging
 
 You can confirm success of these steps by **opening a new terminal** and typing `poetry --version`, which should show your Poetry version without any errors.  
 
-### Step 4) Clone the Steamy Repository
+### Step 4) Setup Repository
 
 Now you're ready to clone the repository.  Type `git clone https://github.com/JDGiardino/Steamy.git` into the command prompt and you should see :
 
