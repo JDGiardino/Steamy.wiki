@@ -1,8 +1,8 @@
-#### Step 1) Install Git
+### Step 1) Install Git
 
 You'll need to install git to preform git commands in the terminal and thus clone (and future update) this repository.  You can install it [here](https://gitforwindows.org/) and follow the installation keeping everything default. 
 
-#### Step 2) Install Python
+### Step 2) Install Python
 
 Next you'll need the latest version of Python from [here](https://www.python.org/downloads/windows/).  Make sure you check off `Add Python to PATH` at the bottom of the installer before proceeding :
 
