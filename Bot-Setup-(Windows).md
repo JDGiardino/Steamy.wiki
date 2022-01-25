@@ -1,4 +1,3 @@
-### Windows Setup
 #### Step 1) Install Git
 
 You'll need to install git to preform git commands in the terminal and thus clone (and future update) this repository.  You can install it [here](https://gitforwindows.org/) and follow the installation keeping everything default. 
