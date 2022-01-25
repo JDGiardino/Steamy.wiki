@@ -1,5 +1,6 @@
 The following lists all the commands Steamy bot can preform and examples of their output:
 
+### $achievement
 `$achievement GAME_NAME` - This command posts to the server the rarest achievement for the given game name.
 
 <img width="664" alt="Screen Shot 2021-12-21 at 10 26 21 PM" src="https://user-images.githubusercontent.com/14614633/147030640-25e85b2d-a7f1-478e-b4d4-2c2a386031b1.png">
