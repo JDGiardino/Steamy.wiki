@@ -1,4 +1,4 @@
-This walkthrough is for setting up the Steamy bot on your Discord server.  
+This walkthrough is for setting up the Steamy bot on your Discord server
 
 ### Step 1) Install Git
 
