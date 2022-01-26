@@ -47,7 +47,12 @@ In order to run this bot, you'll need to setup a personal Steam API key from htt
 
 Now you'll actually set up the bot user. Head to https://discordapp.com/developers and login. From there create a new application, set the name to `Steamy` and image to [the Steam icon](https://www.google.com/search?q=steam+icon&tbm=isch&source=iu&ictx=1&vet=1&fir=8hynYjVJFUF0dM%252CGb1T95sztjRmTM%252C_%253BAchSpA4DjH7QEM%252CnpkQdL8RtTSFyM%252C_%253B-zUyjeBm6ovCVM%252CXN0pmEHbiKS9OM%252C_%253B9hMXImxvW8jXlM%252CcONmuWK17pebeM%252C_%253B_kZqmSftoyURFM%252Ct6coTpJ2-ez1cM%252C_%253B_cU8gNUrJjwzUM%252CS4yjjc59yanu1M%252C_%253B2bCRaHhwcPxBVM%252CXN0pmEHbiKS9OM%252C_%253BNELS2oRXrI_PQM%252C7vZQI2uA8MoknM%252C_%253BEw3iklGCEwGyHM%252Cei_evZrmv3uADM%252C_%253BqOFth9jwk4ePEM%252Cyr-RlZ0T72YoXM%252C_%253BT-9GmSS8r4yDRM%252CtsFgddCOw6LEmM%252C_%253BSQPlt-acUToaEM%252CZWxpyNNPMivswM%252C_%253BH_Ou-2mQVJaNDM%252CXN0pmEHbiKS9OM%252C_%253B5iyGTYYk4B8HWM%252CG6XDcJvebhgsEM%252C_%253BiqIG3IrK38jYfM%252C1PK0z6m7vot2DM%252C_&usg=AI4_-kTteM0yhUUXpC9Li1GpkFvWedHycg&sa=X&ved=2ahUKEwj18PGvtMj1AhXhg-AKHXo5C8QQ9QF6BAgHEAE#imgrc=8hynYjVJFUF0dM), and then click the `Bot` tab on the left. Click `Add bot user` and once that's created, copy the token.  Similar to Step 5, create a new environment variable named 'DISCORD_BOT_TOKEN` and the value should be the token you copied. 
 
-### Step 7) Running the Bot
+### Step 7) Add Bot to your Discord Server
+
+With everything setup you'll now want to invite the bot user to your Discord server.  You can invite it to your server by going to the `OAuth2` tab on the bots application page you set up previously. Once you're there, under scopes check the box that says `bot`, and copy/paste the link it generates into your browser.  There is also [Discord documentation here](https://discordpy.readthedocs.io/en/stable/discord.html) that walks through this part.
+
+
+### Step 8) Running the Bot
 You are all setup and finally ready to run the Steamy bot!  
 
 Simply open command prompt, `cd steamy` and `start /b poetry run start-steamy`.  This runs Steamy in the background, so long as you keep the command prompt open the Steamy bot will be online.  Likewise, closing the command prompt ends Steamy.  If you restart your computer you'll just need to enter the command again.
